@@ -251,6 +251,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 10501082dff4c814eb612dc29eb711ec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  quizPlayMode: 0
+  teamCount: 1
   teamOneScore: 0
   teamTwoScore: 0
   teamThreeScore: 0
@@ -269,6 +271,63 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &787953980
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1646125689212149997, guid: 23eabf1600567b54c8c8613e9be62450, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646125689212149997, guid: 23eabf1600567b54c8c8613e9be62450, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646125689212149997, guid: 23eabf1600567b54c8c8613e9be62450, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646125689212149997, guid: 23eabf1600567b54c8c8613e9be62450, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646125689212149997, guid: 23eabf1600567b54c8c8613e9be62450, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646125689212149997, guid: 23eabf1600567b54c8c8613e9be62450, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646125689212149997, guid: 23eabf1600567b54c8c8613e9be62450, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646125689212149997, guid: 23eabf1600567b54c8c8613e9be62450, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646125689212149997, guid: 23eabf1600567b54c8c8613e9be62450, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646125689212149997, guid: 23eabf1600567b54c8c8613e9be62450, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1824613161317418578, guid: 23eabf1600567b54c8c8613e9be62450, type: 3}
+      propertyPath: m_Name
+      value: Audio Manager
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 23eabf1600567b54c8c8613e9be62450, type: 3}
 --- !u!1 &961794993
 GameObject:
   m_ObjectHideFlags: 0
@@ -1003,3 +1062,4 @@ SceneRoots:
   - {fileID: 249914347}
   - {fileID: 1654781009}
   - {fileID: 358520933}
+  - {fileID: 787953980}

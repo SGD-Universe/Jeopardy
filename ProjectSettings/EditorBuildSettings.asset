@@ -42,7 +42,7 @@ EditorBuildSettings:
     path: Assets/Scenes/LoadSaveTest.unity
     guid: fb2673068819ea94198a761cddfee197
   - enabled: 1
-    path: Assets/Scenes/test-creation-mode.unity
+    path: Assets/Scenes/CreateQuiz.unity
     guid: eb8e72b3f85a40849b20846c2d12056b
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
