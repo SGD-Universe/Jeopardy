@@ -56,10 +56,10 @@ public class QuizMenu : MonoBehaviour
 
     public void LoadCreateQuizScene()
     {
-        SceneManager.LoadScene("test-creation-mode");
+        SceneManager.LoadScene("CreateQuiz");
     }
 
-    public void LoadEditQuizScene()
+    public void LoadEditQuizScene() // NullError
     {
         Debug.LogError("The Edit Quiz Scene does not exist in the Scenes folder!");
     }

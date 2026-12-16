@@ -31,16 +31,16 @@ public class GameManager : MonoBehaviour
             return;
         }
         Instance = this;
-        DontDestroyOnLoad(gameObject);
+        //DontDestroyOnLoad(gameObject);
     }
 
     public void TriggerQuestionCorrect()
     {
-        AudioManager.Instance.PlaySoundCorrect();
+        AudioManager.PlaySoundEvent(SoundType.Correct);
     }
 
     public void TriggerQuestionIncorrect()
     {
-        AudioManager.Instance.PlaySoundIncorrect();
+        AudioManager.PlaySoundEvent(SoundType.Incorrect);
     }
 }

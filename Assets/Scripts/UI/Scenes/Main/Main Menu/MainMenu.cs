@@ -55,7 +55,7 @@ public class MainMenu : MonoBehaviour
             loadGameButton.interactable = true;
         }
 
-        AudioManager.Instance.PlayMainMenuMusic();
+        AudioManager.PlaySoundLoop(SoundType.MusMainMenu);
     }
 
     int CountQuizTemplateJsonFiles(string quizTemplateFolderPath)

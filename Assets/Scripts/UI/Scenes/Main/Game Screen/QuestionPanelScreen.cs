@@ -27,7 +27,7 @@ public class QuestionPanelScreen : MonoBehaviour
     {
         exitQuestionButton.onClick.AddListener(CloseQuestionPanelScreen);
         closeQuestionButton.onClick.AddListener(OpenCloseQuestionWarningScreen);
-        confirmCloseButton.onClick.AddListener(CloseQuestionPanelScreen);
+        confirmCloseButton.onClick.AddListener(CloseQuestionPanelScreen); // NullError
         cancelCloseButton.onClick.AddListener(CancelCloseQuestion);
     }
 

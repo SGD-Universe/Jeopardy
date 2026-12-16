@@ -518,7 +518,7 @@ MonoBehaviour:
   isDailyDouble: 0
   isClosed: 0
   panelGroup: 0
-  panelNumb: 0
+  panelNum: 0
   panelText_Primary: 
   panelText_Secondary: 
   SaveSystem: {fileID: 0}

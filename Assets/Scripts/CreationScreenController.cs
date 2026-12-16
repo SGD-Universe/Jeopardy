@@ -61,7 +61,8 @@ public class CreationScreenController : MonoBehaviour
 
         animator = GetComponent<Animator>();
 
-        AudioManager.Instance.PlayEditorMusic();
+        AudioManager.PlaySoundLoop(SoundType.MusEditor);
+
     }
 
     // Update is called once per frame
